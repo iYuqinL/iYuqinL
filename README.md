@@ -34,11 +34,11 @@ Welcome to my Github page! I am Yuqin Liang(Eachin Leung).
 <!--START_SECTION:waka-->
 
 ```txt
-Python       5 hrs 1 min           █████████░░░░░░░░░░░░░░░░   36.56 %
-Markdown     4 hrs 7 mins          ███████▒░░░░░░░░░░░░░░░░░   29.97 %
-YAML         3 hrs 13 mins         ██████░░░░░░░░░░░░░░░░░░░   23.42 %
-Text         54 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.57 %
-Other        18 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.19 %
+Python       4 hrs 58 mins         █████████░░░░░░░░░░░░░░░░   35.75 %
+Markdown     4 hrs 17 mins         ███████▓░░░░░░░░░░░░░░░░░   30.87 %
+YAML         3 hrs 2 mins          █████▒░░░░░░░░░░░░░░░░░░░   21.87 %
+Text         1 hr 8 mins           ██░░░░░░░░░░░░░░░░░░░░░░░   08.17 %
+Other        18 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.16 %
 ```
 
 <!--END_SECTION:waka-->
